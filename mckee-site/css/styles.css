@@ -113,8 +113,8 @@ a {
 
 /* flexbox code! */
 div.wrap{
-		display: flex;
-		flex-direction: column;
+		display: inline-block;
+		flex-direction: row;
 		align-items: center;
 		gap: 20px;
 }
