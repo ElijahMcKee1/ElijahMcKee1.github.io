@@ -128,6 +128,19 @@ div.wrap{
 	line-height: 1.2em;
 }
 
+.item{
+	width: 600px;
+}
+
+
+.content{
+	width:100%;
+	max-width:600px;
+	text-align: justify;
+	max-width: 0 auto;
+	justify-content: center;
+}
+
 .iframes{
 	display: flex;
 	justify-content: center;
@@ -148,18 +161,6 @@ h1, h2{
 	margin-bottom: 20px;
 }
 
-.item{
-	width: 600px;
-}
-
-
-.content{
-	width:100%;
-	max-width:600px;
-	text-align: justify;
-	max-width: 0 auto;
-	justify-content: center;
-}
 
 
 
