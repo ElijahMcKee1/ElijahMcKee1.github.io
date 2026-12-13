@@ -114,7 +114,7 @@ a {
 /* flexbox code! */
 div.wrap{
 		display: flex;
-		flex-direction: row;
+		flex-direction: column;
 		align-items: center;
 		gap: 20px;
 }
