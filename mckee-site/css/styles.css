@@ -134,7 +134,7 @@ div.wrap{
 }
 
 .iframestwo{
-	display: inline-block;
+	display: flex;
 	justify-content: center;
 	column-gap: 40px;
 	max-width: 400px;
