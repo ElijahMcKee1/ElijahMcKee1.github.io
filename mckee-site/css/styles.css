@@ -79,7 +79,7 @@ h1, h2, h3, h4, h5, h6{
 
 h1{
 	font-size: 2em;
-	color:#37424A;
+	color:#000000;
 	text-align: center;
 	line-height: 2em;
 	margin-bottom: 20px;
@@ -93,7 +93,7 @@ a {
 
 .first-graph:first-letter {
 	float: left;
-	color: #37424A;
+	color: #000000;
 	font-size: 2.5em;
 	line-height: 1em;
 	padding-top: 4px;
@@ -107,7 +107,7 @@ a {
     font-family:  Garamond, serif;
     font-size: 16px;
     line-height: 1.5em;
-    color: #393939;
+    color: #000000;
     padding-bottom: 1.5em;
 
 }
@@ -131,7 +131,6 @@ div.wrap{
 	display: flex;
 	justify-content: center;
 	column-gap: 20px;
-	size: 100;
 }
 
 h1, h2{
