@@ -126,7 +126,8 @@ div.wrap{
 	line-height: 1.2em;
 }
 
-.wrap iframe{
+.iframe{
+	display: flex;
 	justify-content: flex-end;
 }
 
