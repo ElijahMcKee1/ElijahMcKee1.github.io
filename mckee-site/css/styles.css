@@ -137,7 +137,7 @@ div.wrap{
 	display: flex;
 	justify-content: center;
 	column-gap: 20px;
-	block-size: .5;
+	block-size: .05;
 }
 
 h1, h2{
