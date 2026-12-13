@@ -150,6 +150,7 @@ h1, h2{
 
 .item{
 	width: 600px;
+	max-width: 0 auto;
 }
 
 
