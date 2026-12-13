@@ -131,6 +131,7 @@ div.wrap{
 	display: flex;
 	justify-content: center;
 	column-gap: 20px;
+	width: 700px;
 }
 
 .iframestwo{
@@ -147,9 +148,6 @@ h1, h2{
 	margin-bottom: 20px;
 }
 
-.item{
-	width: 700px;
-}
 
 
 .content{
