@@ -150,7 +150,6 @@ h1, h2{
 
 .item{
 	width: 600px;
-	max-width: 0 auto;
 }
 
 
@@ -158,6 +157,7 @@ h1, h2{
 	width:100%;
 	max-width:600px;
 	text-align: justify;
+	max-width: 0 auto;
 	justify-content: center;
 }
 
