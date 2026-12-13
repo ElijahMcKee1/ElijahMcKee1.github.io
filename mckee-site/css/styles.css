@@ -133,6 +133,13 @@ div.wrap{
 	column-gap: 20px;
 }
 
+.iframestwo {
+	display: flex;
+	justify-content: center;
+	column-gap: 20px;
+	block-size: .5;
+}
+
 h1, h2{
 	font-family: 'Source Sans Pro', Helvetica, Arial, sans-serif;
 	color: #FFFFFF;
