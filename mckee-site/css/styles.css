@@ -133,10 +133,11 @@ div.wrap{
 	column-gap: 20px;
 }
 
-.iframestwo {
+.iframestwo{
 	display: flex;
 	justify-content: center;
 	column-gap: 20px;
+	width: 500px;
 }
 
 h1, h2{
@@ -147,7 +148,7 @@ h1, h2{
 }
 
 .item{
-	width: 300px;
+	width: 700px;
 }
 
 
