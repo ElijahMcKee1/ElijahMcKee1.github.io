@@ -127,7 +127,7 @@ div.wrap{
 }
 
 .wrap iframe{
-	justify-content: flex-start;
+	justify-content: start;
 }
 
 h1, h2{
