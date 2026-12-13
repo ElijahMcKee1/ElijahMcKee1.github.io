@@ -135,8 +135,8 @@ div.wrap{
 
 .iframestwo{
 	display: flex;
-	justify-content: center;
-	column-gap: 20px;
+	justify-content: flex-end;
+	column-gap: 40px;
 	max-width: 400px;
 }
 
