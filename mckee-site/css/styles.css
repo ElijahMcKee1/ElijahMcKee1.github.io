@@ -131,6 +131,7 @@ div.wrap{
 	display: flex;
 	justify-content: center;
 	column-gap: 20px;
+	color: #FFFFFF;
 }
 
 h1, h2{
