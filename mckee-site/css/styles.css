@@ -131,14 +131,12 @@ div.wrap{
 	display: flex;
 	justify-content: center;
 	column-gap: 20px;
-	width: 700px;
 }
 
 .iframestwo{
 	display: flex;
 	justify-content: center;
 	column-gap: 20px;
-	width: 500px;
 }
 
 h1, h2{
