@@ -29,7 +29,7 @@ time, mark, audio, video {
 	font: inherit;
 	vertical-align: baseline;
 	font-family:  Georgia, serif;
-	color: #000000;
+	color: #787878;
 }
 /* HTML5 display-role reset for older browsers */
 article, aside, details, figcaption, figure,
@@ -38,6 +38,7 @@ footer, header, hgroup, menu, nav, section {
 }
 body {
 	line-height: 1;
+	background-color: #000000;
 }
 ol, ul {
 	list-style: none;
