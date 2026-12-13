@@ -130,7 +130,8 @@ div.wrap{
 .iframes{
 	display: flex;
 	justify-content: center;
-	column-gap: 10px;
+	column-gap: 20px;
+	size: 100;
 }
 
 h1, h2{
