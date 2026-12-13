@@ -155,10 +155,8 @@ h1, h2{
 
 .content{
 	width:100%;
-	margin:0 auto;
 	max-width:600px;
 	text-align: justify;
-	justify-content: center;
 }
 
 
