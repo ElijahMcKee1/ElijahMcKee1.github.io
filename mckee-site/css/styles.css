@@ -81,7 +81,7 @@ h1, h2, h3, h4, h5, h6{
 h1{
 	font-size: 3em !important;
 	color:#FFFFFF;
-	text-align: center;
+	text-align: left;
 	line-height: 1.25em;
 	margin-bottom: 30px;
 	margin-top: 40px;
@@ -92,9 +92,6 @@ h2{
 	font-style: italic;
 }
 
-h3{
-	font-family: Georgia, sans-serif;
-}
 
 a {
     color: #93c5fd;
