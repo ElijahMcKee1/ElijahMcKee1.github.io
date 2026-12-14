@@ -85,6 +85,8 @@ h1{
 	line-height: 1.25em;
 	margin-bottom: 30px;
 	margin-top: 40px;
+	border-top: 1px solid;
+	padding-top: 20px;
 }
 
 h2{
