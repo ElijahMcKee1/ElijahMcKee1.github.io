@@ -87,6 +87,10 @@ h1{
 	margin-top: 40px;
 }
 
+h2{
+	font-size: 1em;
+}
+
 a {
     color: #93c5fd;
     text-decoration: none;
