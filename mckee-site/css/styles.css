@@ -84,7 +84,7 @@ h1{
 	text-align: left;
 	line-height: 1.25em;
 	margin-bottom: 30px;
-	margin-top: 40px;
+	margin-top: 20px;
 }
 
 h2{
@@ -106,7 +106,7 @@ h4{
 	font-family: 'Source Sans Pro', Helvetica, Arial, sans-serif;
 	font-style: italic;
 	padding-top: 20px;
-	color: #787878;
+	color: #DCDCDC;
 }
 
 a {
