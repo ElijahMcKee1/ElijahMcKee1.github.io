@@ -101,6 +101,12 @@ h3{
 	padding-bottom: 20px;
 }
 
+h4{
+	font-size: .5em !important;
+	font-family: 'Source Sans Pro', Helvetica, Arial, sans-serif;
+	font-style: italic;
+}
+
 a {
     color: #93c5fd;
     text-decoration: none;
