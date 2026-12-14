@@ -25,6 +25,7 @@ time, mark, audio, video {
 	margin: 0;
 	padding: 0;
 	border: 0;
+	font-size: 100%;
 	font: inherit;
 	vertical-align: baseline;
 	font-family:  Georgia, serif;
@@ -78,7 +79,7 @@ h1, h2, h3, h4, h5, h6{
 
 
 h1{
-	font-size: 20em;
+	font-size: 2em;
 	color:#FFFFFF;
 	text-align: center;
 	line-height: 2em;
@@ -105,7 +106,7 @@ a {
 
  p{
     font-family:  Garamond, serif;
-    font-size: 16px;
+    font-size: 20px;
     line-height: 1.5em;
     color: #FFFFFF;
     padding-bottom: 1.5em;
