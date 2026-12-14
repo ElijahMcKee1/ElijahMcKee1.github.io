@@ -90,13 +90,10 @@ h1{
 h2{
 	font-size: 1.5em !important;
 	font-style: italic;
-	border-bottom: 1px solid;
-	padding-bottom: 25px;
 }
 
 h3{
-	font-size: 1.5em !important;
-	font-style: italic;
+	font-size: 1em !important;
 	border-bottom: 1px solid;
 	padding-bottom: 25px;
 }
