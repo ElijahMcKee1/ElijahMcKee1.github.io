@@ -143,7 +143,7 @@ div.wrap{
 }
 
 .iframes{
-	display: block;
+	display: flex;
 	justify-content: center;
 	column-gap: 20px;
 }
