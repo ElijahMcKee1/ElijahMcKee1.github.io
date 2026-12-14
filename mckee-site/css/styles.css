@@ -93,7 +93,7 @@ h2{
 }
 
 h3{
-	font-family: Georgia, serif;
+	font-family: Georgia, serif !important;
 }
 
 a {
