@@ -28,7 +28,7 @@ time, mark, audio, video {
 	font-size: 100%;
 	font: inherit;
 	vertical-align: baseline;
-	font-family:  Georgia, serif;
+	font-family:  Georgia, sans-serif;
 	color: #FFFFFF;
 }
 /* HTML5 display-role reset for older browsers */
